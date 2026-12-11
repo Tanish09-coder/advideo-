@@ -1,0 +1,8 @@
+node_modules/
+.remotion/
+dist/
+build/
+output/checks/
+*.log
+.DS_Store
+__pycache__/
