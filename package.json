@@ -1,0 +1,22 @@
+{
+  "name": "sure-plus-lost-time",
+  "version": "1.0.0",
+  "description": "Ek Missed Appointment... Aur Doctor Ka Lost Time - Sure+ 45s Hinglish Cartoon Ad",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "studio": "remotion studio src/index.ts",
+    "build": "remotion render src/index.ts SurePlusLostTime output/sure-plus-lost-time.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}
