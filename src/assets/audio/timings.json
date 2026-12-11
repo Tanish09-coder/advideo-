@@ -1,0 +1,705 @@
+{
+  "s1_narrator": {
+    "file": "audio/s1_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 4.224,
+    "speechEnd": 3.662,
+    "subtitle": "Clinic ke baad bhi patients chhoti-chhoti baaton mein ulajh jaate hain!",
+    "words": [
+      {
+        "text": "Clinic",
+        "start": 0.088,
+        "end": 0.344
+      },
+      {
+        "text": "के",
+        "start": 0.344,
+        "end": 0.486
+      },
+      {
+        "text": "बाद",
+        "start": 0.486,
+        "end": 0.76
+      },
+      {
+        "text": "भी",
+        "start": 0.76,
+        "end": 0.921
+      },
+      {
+        "text": "patients",
+        "start": 0.931,
+        "end": 1.404
+      },
+      {
+        "text": "छोटी-छोटी",
+        "start": 1.433,
+        "end": 2.001
+      },
+      {
+        "text": "बातों",
+        "start": 2.01,
+        "end": 2.294
+      },
+      {
+        "text": "में",
+        "start": 2.294,
+        "end": 2.398
+      },
+      {
+        "text": "उलझ",
+        "start": 2.427,
+        "end": 2.673
+      },
+      {
+        "text": "जाते",
+        "start": 2.673,
+        "end": 2.967
+      },
+      {
+        "text": "हैं",
+        "start": 3.014,
+        "end": 3.582
+      }
+    ]
+  },
+  "s2_riya": {
+    "file": "audio/s2_riya.mp3",
+    "speaker": "riya",
+    "duration": 3.696,
+    "speechEnd": 3.097,
+    "subtitle": "Riya: \"Arre yaar, doctor ka appointment toh bhool hi gayi!\"",
+    "words": [
+      {
+        "text": "अरे",
+        "start": 0.1,
+        "end": 0.408
+      },
+      {
+        "text": "यार",
+        "start": 0.417,
+        "end": 0.794
+      },
+      {
+        "text": "doctor",
+        "start": 0.913,
+        "end": 1.38
+      },
+      {
+        "text": "का",
+        "start": 1.39,
+        "end": 1.548
+      },
+      {
+        "text": "appointment",
+        "start": 1.558,
+        "end": 2.173
+      },
+      {
+        "text": "तो",
+        "start": 2.183,
+        "end": 2.302
+      },
+      {
+        "text": "भूल",
+        "start": 2.312,
+        "end": 2.55
+      },
+      {
+        "text": "ही",
+        "start": 2.56,
+        "end": 2.699
+      },
+      {
+        "text": "गई",
+        "start": 2.709,
+        "end": 3.017
+      }
+    ]
+  },
+  "s2_narrator": {
+    "file": "audio/s2_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 5.352,
+    "speechEnd": 4.685,
+    "subtitle": "Par Sure+ ke saath Riya ko call aur WhatsApp reminder milta hai, har visit se pehle!",
+    "words": [
+      {
+        "text": "पर",
+        "start": 0.088,
+        "end": 0.211
+      },
+      {
+        "text": "Sure",
+        "start": 0.211,
+        "end": 0.523
+      },
+      {
+        "text": "Plus",
+        "start": 0.523,
+        "end": 0.808
+      },
+      {
+        "text": "के",
+        "start": 0.817,
+        "end": 0.902
+      },
+      {
+        "text": "साथ",
+        "start": 0.902,
+        "end": 1.177
+      },
+      {
+        "text": "Riya",
+        "start": 1.186,
+        "end": 1.423
+      },
+      {
+        "text": "को",
+        "start": 1.423,
+        "end": 1.556
+      },
+      {
+        "text": "call",
+        "start": 1.565,
+        "end": 1.859
+      },
+      {
+        "text": "और",
+        "start": 1.887,
+        "end": 2.02
+      },
+      {
+        "text": "WhatsApp",
+        "start": 2.048,
+        "end": 2.512
+      },
+      {
+        "text": "reminder",
+        "start": 2.512,
+        "end": 2.948
+      },
+      {
+        "text": "मिलता",
+        "start": 2.948,
+        "end": 3.27
+      },
+      {
+        "text": "है",
+        "start": 3.27,
+        "end": 3.45
+      },
+      {
+        "text": "हर",
+        "start": 3.677,
+        "end": 3.828
+      },
+      {
+        "text": "visit",
+        "start": 3.828,
+        "end": 4.112
+      },
+      {
+        "text": "से",
+        "start": 4.112,
+        "end": 4.255
+      },
+      {
+        "text": "पहले",
+        "start": 4.255,
+        "end": 4.605
+      }
+    ]
+  },
+  "s3_priya": {
+    "file": "audio/s3_priya.mp3",
+    "speaker": "priya",
+    "duration": 3.168,
+    "speechEnd": 2.561,
+    "subtitle": "Priya: \"Mera prescription kahan gaya, abhi chahiye!\"",
+    "words": [
+      {
+        "text": "मेरा",
+        "start": 0.1,
+        "end": 0.467
+      },
+      {
+        "text": "prescription",
+        "start": 0.477,
+        "end": 1.052
+      },
+      {
+        "text": "कहाँ",
+        "start": 1.062,
+        "end": 1.281
+      },
+      {
+        "text": "गया",
+        "start": 1.29,
+        "end": 1.578
+      },
+      {
+        "text": "अभी",
+        "start": 1.727,
+        "end": 1.995
+      },
+      {
+        "text": "चाहिए",
+        "start": 2.005,
+        "end": 2.481
+      }
+    ]
+  },
+  "s3_narrator": {
+    "file": "audio/s3_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 4.584,
+    "speechEnd": 3.624,
+    "subtitle": "Sure+ se Priya apna digital prescription phone par dekh sakti hai.",
+    "words": [
+      {
+        "text": "Sure",
+        "start": 0.088,
+        "end": 0.372
+      },
+      {
+        "text": "Plus",
+        "start": 0.372,
+        "end": 0.656
+      },
+      {
+        "text": "से",
+        "start": 0.666,
+        "end": 0.817
+      },
+      {
+        "text": "Priya",
+        "start": 0.817,
+        "end": 1.082
+      },
+      {
+        "text": "अपना",
+        "start": 1.111,
+        "end": 1.414
+      },
+      {
+        "text": "digital",
+        "start": 1.423,
+        "end": 1.783
+      },
+      {
+        "text": "prescription",
+        "start": 1.783,
+        "end": 2.342
+      },
+      {
+        "text": "phone",
+        "start": 2.342,
+        "end": 2.597
+      },
+      {
+        "text": "पर",
+        "start": 2.597,
+        "end": 2.758
+      },
+      {
+        "text": "देख",
+        "start": 2.758,
+        "end": 2.957
+      },
+      {
+        "text": "सकती",
+        "start": 2.957,
+        "end": 3.308
+      },
+      {
+        "text": "है",
+        "start": 3.308,
+        "end": 3.544
+      }
+    ]
+  },
+  "s4_doctor": {
+    "file": "audio/s4_doctor.mp3",
+    "speaker": "doctor",
+    "duration": 2.616,
+    "speechEnd": 1.916,
+    "subtitle": "Doctor: \"Jiya ji, pichli report dikhaiye?\"",
+    "words": [
+      {
+        "text": "Jiya",
+        "start": 0.09,
+        "end": 0.377
+      },
+      {
+        "text": "जी",
+        "start": 0.377,
+        "end": 0.606
+      },
+      {
+        "text": "पिछली",
+        "start": 0.625,
+        "end": 0.973
+      },
+      {
+        "text": "report",
+        "start": 0.973,
+        "end": 1.33
+      },
+      {
+        "text": "दिखाइए",
+        "start": 1.33,
+        "end": 1.836
+      }
+    ]
+  },
+  "s4_jiya": {
+    "file": "audio/s4_jiya.mp3",
+    "speaker": "jiya",
+    "duration": 3.816,
+    "speechEnd": 3.226,
+    "subtitle": "Jiya: \"Doctor sahab, yahin rakhi thi, mil nahi rahi!\"",
+    "words": [
+      {
+        "text": "Doctor",
+        "start": 0.1,
+        "end": 0.596
+      },
+      {
+        "text": "साहब",
+        "start": 0.606,
+        "end": 1.082
+      },
+      {
+        "text": "यहीं",
+        "start": 1.211,
+        "end": 1.489
+      },
+      {
+        "text": "रखी",
+        "start": 1.499,
+        "end": 1.767
+      },
+      {
+        "text": "थी",
+        "start": 1.777,
+        "end": 2.163
+      },
+      {
+        "text": "मिल",
+        "start": 2.322,
+        "end": 2.55
+      },
+      {
+        "text": "नहीं",
+        "start": 2.56,
+        "end": 2.769
+      },
+      {
+        "text": "रही",
+        "start": 2.779,
+        "end": 3.146
+      }
+    ]
+  },
+  "s4_narrator": {
+    "file": "audio/s4_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 4.416,
+    "speechEnd": 3.444,
+    "subtitle": "Sure+ par Jiya pichli reports turant phone par dikha sakti hai.",
+    "words": [
+      {
+        "text": "Sure",
+        "start": 0.088,
+        "end": 0.381
+      },
+      {
+        "text": "Plus",
+        "start": 0.381,
+        "end": 0.637
+      },
+      {
+        "text": "पर",
+        "start": 0.637,
+        "end": 0.808
+      },
+      {
+        "text": "Jiya",
+        "start": 0.808,
+        "end": 1.082
+      },
+      {
+        "text": "पिछली",
+        "start": 1.082,
+        "end": 1.414
+      },
+      {
+        "text": "reports",
+        "start": 1.414,
+        "end": 1.83
+      },
+      {
+        "text": "तुरंत",
+        "start": 1.849,
+        "end": 2.152
+      },
+      {
+        "text": "phone",
+        "start": 2.152,
+        "end": 2.398
+      },
+      {
+        "text": "पर",
+        "start": 2.398,
+        "end": 2.569
+      },
+      {
+        "text": "दिखा",
+        "start": 2.569,
+        "end": 2.815
+      },
+      {
+        "text": "सकती",
+        "start": 2.815,
+        "end": 3.128
+      },
+      {
+        "text": "है",
+        "start": 3.128,
+        "end": 3.364
+      }
+    ]
+  },
+  "s5_bill": {
+    "file": "audio/s5_bill.mp3",
+    "speaker": "bill_patient",
+    "duration": 2.616,
+    "speechEnd": 1.886,
+    "subtitle": "Arjun: \"Consultation bill kahan rakh diya yaar?\"",
+    "words": [
+      {
+        "text": "Consultation",
+        "start": 0.09,
+        "end": 0.764
+      },
+      {
+        "text": "bill",
+        "start": 0.764,
+        "end": 0.963
+      },
+      {
+        "text": "कहाँ",
+        "start": 0.963,
+        "end": 1.201
+      },
+      {
+        "text": "रख",
+        "start": 1.201,
+        "end": 1.33
+      },
+      {
+        "text": "दिया",
+        "start": 1.33,
+        "end": 1.588
+      },
+      {
+        "text": "यार",
+        "start": 1.588,
+        "end": 1.806
+      }
+    ]
+  },
+  "s5_narrator": {
+    "file": "audio/s5_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 4.56,
+    "speechEnd": 3.605,
+    "subtitle": "Sure+ ke saath consultation bill bhi seedha WhatsApp par aata hai!",
+    "words": [
+      {
+        "text": "Sure",
+        "start": 0.088,
+        "end": 0.381
+      },
+      {
+        "text": "Plus",
+        "start": 0.381,
+        "end": 0.675
+      },
+      {
+        "text": "के",
+        "start": 0.684,
+        "end": 0.779
+      },
+      {
+        "text": "साथ",
+        "start": 0.779,
+        "end": 1.063
+      },
+      {
+        "text": "consultation",
+        "start": 1.092,
+        "end": 1.755
+      },
+      {
+        "text": "bill",
+        "start": 1.755,
+        "end": 1.944
+      },
+      {
+        "text": "भी",
+        "start": 1.953,
+        "end": 2.105
+      },
+      {
+        "text": "सीधा",
+        "start": 2.105,
+        "end": 2.417
+      },
+      {
+        "text": "WhatsApp",
+        "start": 2.446,
+        "end": 2.872
+      },
+      {
+        "text": "पर",
+        "start": 2.872,
+        "end": 3.014
+      },
+      {
+        "text": "आता",
+        "start": 3.014,
+        "end": 3.27
+      },
+      {
+        "text": "है",
+        "start": 3.27,
+        "end": 3.525
+      }
+    ]
+  },
+  "s6_narrator": {
+    "file": "audio/s6_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 4.68,
+    "speechEnd": 4.05,
+    "subtitle": "Ek clinic, chaar roz ke problems, aur ek smart solution—Sure+!",
+    "words": [
+      {
+        "text": "एक",
+        "start": 0.088,
+        "end": 0.249
+      },
+      {
+        "text": "clinic",
+        "start": 0.287,
+        "end": 0.628
+      },
+      {
+        "text": "चार",
+        "start": 0.798,
+        "end": 1.006
+      },
+      {
+        "text": "रोज़",
+        "start": 1.006,
+        "end": 1.262
+      },
+      {
+        "text": "के",
+        "start": 1.262,
+        "end": 1.347
+      },
+      {
+        "text": "problems",
+        "start": 1.347,
+        "end": 1.802
+      },
+      {
+        "text": "और",
+        "start": 2.02,
+        "end": 2.162
+      },
+      {
+        "text": "एक",
+        "start": 2.237,
+        "end": 2.408
+      },
+      {
+        "text": "smart",
+        "start": 2.417,
+        "end": 2.749
+      },
+      {
+        "text": "solution",
+        "start": 2.749,
+        "end": 3.222
+      },
+      {
+        "text": "Sure",
+        "start": 3.326,
+        "end": 3.62
+      },
+      {
+        "text": "Plus!",
+        "start": 3.62,
+        "end": 3.97
+      }
+    ]
+  },
+  "s7_narrator": {
+    "file": "audio/s7_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 3.864,
+    "speechEnd": 3.236,
+    "subtitle": "Doctor, patients se touch mat khoyiye—choose Sure+!",
+    "words": [
+      {
+        "text": "Doctor",
+        "start": 0.088,
+        "end": 0.512
+      },
+      {
+        "text": "patients",
+        "start": 0.656,
+        "end": 1.069
+      },
+      {
+        "text": "से",
+        "start": 1.069,
+        "end": 1.233
+      },
+      {
+        "text": "touch",
+        "start": 1.233,
+        "end": 1.492
+      },
+      {
+        "text": "मत",
+        "start": 1.492,
+        "end": 1.694
+      },
+      {
+        "text": "खोइए",
+        "start": 1.713,
+        "end": 2.088
+      },
+      {
+        "text": "choose",
+        "start": 2.185,
+        "end": 2.473
+      },
+      {
+        "text": "Sure",
+        "start": 2.502,
+        "end": 2.81
+      },
+      {
+        "text": "Plus!",
+        "start": 2.81,
+        "end": 3.156
+      }
+    ]
+  }
+}
