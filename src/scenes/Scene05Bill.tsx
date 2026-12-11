@@ -32,32 +32,6 @@ export const Scene05Bill: React.FC<Scene05Props> = ({solutionStartFrame, billTal
         <AbsoluteFill>
           <StudyDeskBg />
 
-          <div
-            style={{
-              position: 'absolute',
-              top: 115,
-              left: 0,
-              right: 0,
-              display: 'flex',
-              justifyContent: 'center',
-            }}
-          >
-            <div
-              style={{
-                background: '#E0F2FE',
-                border: `4px solid ${COLORS.ink}`,
-                borderRadius: 24,
-                padding: '12px 30px',
-                fontFamily: 'Poppins, Plus Jakarta Sans, sans-serif',
-                fontSize: 31,
-                fontWeight: 800,
-                color: '#0369A1',
-              }}
-            >
-              Where Is the Consultation Bill?
-            </div>
-          </div>
-
           {/* Scattered receipts/papers on side table */}
           <svg width="240" height="140" viewBox="0 0 240 140" style={{position: 'absolute', bottom: 870, right: 90}}>
             <rect x="20" y="55" width="75" height="60" rx="6" transform="rotate(-14 20 55)" fill="#FFFFFF" stroke={COLORS.ink} strokeWidth="3" />

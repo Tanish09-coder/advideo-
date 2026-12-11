@@ -34,33 +34,6 @@ export const Scene03Priya: React.FC<Scene03Props> = ({solutionStartFrame, priyaT
         <AbsoluteFill>
           <BedroomDresserBg />
 
-          {/* Top Problem Label */}
-          <div
-            style={{
-              position: 'absolute',
-              top: 115,
-              left: 0,
-              right: 0,
-              display: 'flex',
-              justifyContent: 'center',
-            }}
-          >
-            <div
-              style={{
-                background: '#FEF3C7',
-                border: `4px solid ${COLORS.ink}`,
-                borderRadius: 24,
-                padding: '12px 30px',
-                fontFamily: 'Poppins, Plus Jakarta Sans, sans-serif',
-                fontSize: 32,
-                fontWeight: 800,
-                color: '#92400E',
-              }}
-            >
-              Where is the Paper Prescription?
-            </div>
-          </div>
-
           {/* Handbag being rummaged through on left */}
           <svg
             width="230"

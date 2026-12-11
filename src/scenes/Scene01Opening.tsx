@@ -23,12 +23,6 @@ export const Scene01Opening: React.FC<Scene01Props> = ({durationInFrames}) => {
     easing: Easing.out(Easing.quad),
   });
 
-  const bannerPop = spring({
-    frame: Math.max(0, frame - 8),
-    fps,
-    config: {damping: 13, stiffness: 130},
-  });
-
   const montageSlide = spring({
     frame: Math.max(0, frame - splitFrame),
     fps,
@@ -101,41 +95,6 @@ export const Scene01Opening: React.FC<Scene01Props> = ({durationInFrames}) => {
         </div>
         <div style={{position: 'absolute', bottom: 420, right: 235}}>
           <Character characterId="bill" expression="neutral" pose="idle" scale={0.86} flipX phaseOffset={20} />
-        </div>
-
-        {/* Top Opening Hook Card */}
-        <div
-          style={{
-            position: 'absolute',
-            top: 125,
-            left: 64,
-            right: 64,
-            display: 'flex',
-            justifyContent: 'center',
-            transform: `scale(${bannerPop})`,
-          }}
-        >
-          <div
-            style={{
-              background: 'rgba(255,255,255,0.95)',
-              border: `4px solid ${COLORS.ink}`,
-              borderRadius: 28,
-              padding: '22px 34px',
-              textAlign: 'center',
-              boxShadow: '0 14px 32px rgba(15, 23, 42, 0.16)',
-            }}
-          >
-            <div
-              style={{
-                fontFamily: 'Poppins, Plus Jakarta Sans, sans-serif',
-                fontSize: 38,
-                fontWeight: 800,
-                color: COLORS.brandNavy,
-              }}
-            >
-              After the Clinic Visit...
-            </div>
-          </div>
         </div>
       </AbsoluteFill>
 

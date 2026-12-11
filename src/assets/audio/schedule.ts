@@ -89,26 +89,17 @@ function buildScene(
 function buildSchedule() {
   let cursor = 0;
 
-  const s1 = buildScene(
-    'scene1',
-    cursor,
-    [
-      {clipId: 's1_narrator_a', gapBeforeSec: 0.2},
-      {clipId: 's1_narrator_b', gapBeforeSec: 0.14},
-    ],
-    0.25,
-  );
+  const s1 = buildScene('scene1', cursor, [{clipId: 's1_narrator', gapBeforeSec: 0.12}], 0.15);
   cursor += s1.durationFrames;
 
   const s2 = buildScene(
     'scene2',
     cursor,
     [
-      {clipId: 's2_riya', gapBeforeSec: 0.32},
-      {clipId: 's2_narrator1', gapBeforeSec: 0.12},
-      {clipId: 's2_narrator2', gapBeforeSec: 0.24, marksSolutionStart: true},
+      {clipId: 's2_riya', gapBeforeSec: 0.2},
+      {clipId: 's2_narrator2', gapBeforeSec: 0.18, marksSolutionStart: true},
     ],
-    0.25,
+    0.15,
   );
   cursor += s2.durationFrames;
 
@@ -116,11 +107,10 @@ function buildSchedule() {
     'scene3',
     cursor,
     [
-      {clipId: 's3_priya', gapBeforeSec: 0.22},
-      {clipId: 's3_narrator1', gapBeforeSec: 0.12},
-      {clipId: 's3_narrator2', gapBeforeSec: 0.24, marksSolutionStart: true},
+      {clipId: 's3_priya', gapBeforeSec: 0.15},
+      {clipId: 's3_narrator2', gapBeforeSec: 0.18, marksSolutionStart: true},
     ],
-    0.25,
+    0.15,
   );
   cursor += s3.durationFrames;
 
@@ -128,12 +118,11 @@ function buildSchedule() {
     'scene4',
     cursor,
     [
-      {clipId: 's4_doctor', gapBeforeSec: 0.2},
-      {clipId: 's4_jiya', gapBeforeSec: 0.12},
-      {clipId: 's4_narrator1', gapBeforeSec: 0.14},
-      {clipId: 's4_narrator2', gapBeforeSec: 0.24, marksSolutionStart: true},
+      {clipId: 's4_doctor', gapBeforeSec: 0.14},
+      {clipId: 's4_jiya', gapBeforeSec: 0.1},
+      {clipId: 's4_narrator2', gapBeforeSec: 0.18, marksSolutionStart: true},
     ],
-    0.25,
+    0.15,
   );
   cursor += s4.durationFrames;
 
@@ -141,34 +130,17 @@ function buildSchedule() {
     'scene5',
     cursor,
     [
-      {clipId: 's5_bill', gapBeforeSec: 0.22},
-      {clipId: 's5_narrator1', gapBeforeSec: 0.12},
-      {clipId: 's5_narrator2', gapBeforeSec: 0.24, marksSolutionStart: true},
+      {clipId: 's5_bill', gapBeforeSec: 0.15},
+      {clipId: 's5_narrator2', gapBeforeSec: 0.18, marksSolutionStart: true},
     ],
-    0.25,
+    0.15,
   );
   cursor += s5.durationFrames;
 
-  const s6 = buildScene(
-    'scene6',
-    cursor,
-    [
-      {clipId: 's6_narrator_a', gapBeforeSec: 0.2},
-      {clipId: 's6_narrator_b', gapBeforeSec: 0.14},
-    ],
-    0.28,
-  );
+  const s6 = buildScene('scene6', cursor, [{clipId: 's6_narrator', gapBeforeSec: 0.14}], 0.15);
   cursor += s6.durationFrames;
 
-  const s7 = buildScene(
-    'scene7',
-    cursor,
-    [
-      {clipId: 's7_narrator_a', gapBeforeSec: 0.22},
-      {clipId: 's7_narrator_b', gapBeforeSec: 0.14},
-    ],
-    0.85,
-  );
+  const s7 = buildScene('scene7', cursor, [{clipId: 's7_narrator', gapBeforeSec: 0.16}], 0.6);
   cursor += s7.durationFrames;
 
   const scenes = {s1, s2, s3, s4, s5, s6, s7};

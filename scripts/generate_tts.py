@@ -10,183 +10,120 @@ os.makedirs(PUBLIC_AUDIO_DIR, exist_ok=True)
 os.makedirs(SRC_AUDIO_DIR, exist_ok=True)
 
 CLIPS = [
-    # Scene 1
+    # Scene 1 (0 - 4.5s)
     {
-        "id": "s1_narrator_a",
+        "id": "s1_narrator",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+30%",
         "pitch": "+0Hz",
-        "tts_text": "Running a clinic is not just about treating patients.",
-        "subtitle": "Running a clinic is not just about treating patients.",
+        "tts_text": "After a clinic visit, small patient problems create big frustrations.",
+        "subtitle": "After a clinic visit, small patient problems create big frustrations.",
     },
-    {
-        "id": "s1_narrator_b",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
-        "pitch": "+0Hz",
-        "tts_text": "Sometimes, even after the consultation, patients face small problems that create big frustrations.",
-        "subtitle": "Sometimes, even after the consultation, patients face small problems that create big frustrations.",
-    },
-    # Scene 2
+    # Scene 2 (4.5 - 12.0s)
     {
         "id": "s2_riya",
         "speaker": "riya",
         "voice": "en-IN-NeerjaExpressiveNeural",
-        "rate": "+32%",
+        "rate": "+24%",
         "pitch": "+4Hz",
-        "tts_text": "Oh no! I completely forgot my doctor's appointment!",
-        "subtitle": "Riya: \"Oh no! I completely forgot my doctor's appointment!\"",
-    },
-    {
-        "id": "s2_narrator1",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
-        "pitch": "+0Hz",
-        "tts_text": "Meet Riya. She had an appointment with her doctor, but her busy schedule made her forget.",
-        "subtitle": "Meet Riya. She had an appointment with her doctor, but her busy schedule made her forget.",
+        "tts_text": "Oh no! I forgot my doctor's appointment!",
+        "subtitle": "Riya: \"Oh no! I forgot my doctor's appointment!\"",
     },
     {
         "id": "s2_narrator2",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+30%",
         "pitch": "+0Hz",
-        "tts_text": "But with Sure Plus, Riya receives appointment reminders through calls and WhatsApp, helping her remember her visit.",
-        "subtitle": "But with Sure+, Riya receives appointment reminders through calls and WhatsApp, helping her remember her visit.",
+        "tts_text": "With Sure Plus, Riya gets call and WhatsApp reminders, so she never misses her visit.",
+        "subtitle": "With Sure+, Riya gets call and WhatsApp reminders, so she never misses her visit.",
     },
-    # Scene 3
+    # Scene 3 (12.0 - 18.5s)
     {
         "id": "s3_priya",
         "speaker": "priya",
         "voice": "en-IN-NeerjaNeural",
-        "rate": "+32%",
+        "rate": "+24%",
         "pitch": "+8Hz",
-        "tts_text": "Where did I keep that prescription? I need it right now!",
-        "subtitle": "Priya: \"Where did I keep that prescription? I need it right now!\"",
-    },
-    {
-        "id": "s3_narrator1",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
-        "pitch": "+0Hz",
-        "tts_text": "Meet Priya. She needs her prescription, but finding that little piece of paper becomes a big task.",
-        "subtitle": "Meet Priya. She needs her prescription, but finding that little piece of paper becomes a big task.",
+        "tts_text": "Where is my prescription? I need it now!",
+        "subtitle": "Priya: \"Where is my prescription? I need it now!\"",
     },
     {
         "id": "s3_narrator2",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+30%",
         "pitch": "+0Hz",
-        "tts_text": "With Sure Plus, Priya can easily access her prescription on her phone.",
-        "subtitle": "With Sure+, Priya can easily access her prescription on her phone.",
+        "tts_text": "With Sure Plus, Priya finds her prescription right on her phone.",
+        "subtitle": "With Sure+, Priya finds her prescription right on her phone.",
     },
-    # Scene 4
+    # Scene 4 (18.5 - 26.5s)
     {
         "id": "s4_doctor",
         "speaker": "doctor",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+30%",
+        "rate": "+24%",
         "pitch": "-8Hz",
-        "tts_text": "Could you show me your previous report?",
-        "subtitle": "Doctor: \"Could you show me your previous report?\"",
+        "tts_text": "Could you show your previous report?",
+        "subtitle": "Doctor: \"Could you show your previous report?\"",
     },
     {
         "id": "s4_jiya",
         "speaker": "jiya",
         "voice": "en-IN-NeerjaNeural",
-        "rate": "+32%",
+        "rate": "+24%",
         "pitch": "-6Hz",
-        "tts_text": "I had it somewhere, doctor... but I can't find it!",
-        "subtitle": "Jiya: \"I had it somewhere, doctor… but I can't find it!\"",
-    },
-    {
-        "id": "s4_narrator1",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
-        "pitch": "+0Hz",
-        "tts_text": "Meet Jiya. She needs her previous medical report, but it's lost somewhere among all her documents.",
-        "subtitle": "Meet Jiya. She needs her previous medical report, but it's lost somewhere among all her documents.",
+        "tts_text": "Sorry doctor, I can't find it!",
+        "subtitle": "Jiya: \"Sorry doctor, I can't find it!\"",
     },
     {
         "id": "s4_narrator2",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+30%",
         "pitch": "+0Hz",
-        "tts_text": "With Sure Plus, Jiya can access her previous report right on her phone.",
-        "subtitle": "With Sure+, Jiya can access her previous report right on her phone.",
+        "tts_text": "With Sure Plus, Jiya views previous reports anytime on her phone.",
+        "subtitle": "With Sure+, Jiya views previous reports anytime on her phone.",
     },
-    # Scene 5
+    # Scene 5 (26.5 - 33.0s)
     {
         "id": "s5_bill",
         "speaker": "bill_patient",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+32%",
+        "rate": "+24%",
         "pitch": "+7Hz",
-        "tts_text": "I need my consultation bill... but where did I keep it?",
-        "subtitle": "Patient: \"I need my consultation bill… but where did I keep it?\"",
-    },
-    {
-        "id": "s5_narrator1",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
-        "pitch": "+0Hz",
-        "tts_text": "And sometimes, even finding a consultation bill becomes a challenge.",
-        "subtitle": "And sometimes, even finding a consultation bill becomes a challenge.",
+        "tts_text": "Where did I keep my consultation bill?",
+        "subtitle": "Patient: \"Where did I keep my consultation bill?\"",
     },
     {
         "id": "s5_narrator2",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+30%",
         "pitch": "+0Hz",
-        "tts_text": "With Sure Plus, patients can receive their bills on WhatsApp and find them whenever they need them.",
-        "subtitle": "With Sure+, patients can receive their bills on WhatsApp and find them whenever they need them.",
+        "tts_text": "With Sure Plus, patients get their bills directly on WhatsApp.",
+        "subtitle": "With Sure+, patients get their bills directly on WhatsApp.",
     },
-    # Scene 6
+    # Scene 6 (33.0 - 38.5s)
     {
-        "id": "s6_narrator_a",
+        "id": "s6_narrator",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+28%",
         "pitch": "+0Hz",
-        "tts_text": "One clinic. Four everyday problems. One smarter way to stay connected.",
-        "subtitle": "One clinic. Four everyday problems. One smarter way to stay connected.",
+        "tts_text": "One clinic. Four everyday problems. Solved smarter with Sure Plus.",
+        "subtitle": "One clinic. Four everyday problems. Solved smarter with Sure+.",
     },
+    # Scene 7 (38.5 - 45.0s)
     {
-        "id": "s6_narrator_b",
+        "id": "s7_narrator",
         "speaker": "narrator",
         "voice": "en-IN-PrabhatNeural",
-        "rate": "+42%",
+        "rate": "+26%",
         "pitch": "+0Hz",
-        "tts_text": "Sure Plus makes the patient experience easier, even beyond the clinic.",
-        "subtitle": "Sure+ makes the patient experience easier, even beyond the clinic.",
-    },
-    # Scene 7
-    {
-        "id": "s7_narrator_a",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+40%",
-        "pitch": "+0Hz",
-        "tts_text": "Doctor, don't let patients slip through the cracks. Stay connected. Make every interaction count.",
-        "subtitle": "Doctor, don't let patients slip through the cracks. Stay connected. Make every interaction count.",
-    },
-    {
-        "id": "s7_narrator_b",
-        "speaker": "narrator",
-        "voice": "en-IN-PrabhatNeural",
-        "rate": "+40%",
-        "pitch": "+0Hz",
-        "tts_text": "Choose Sure Plus. Take care of your patients, even after they leave your clinic.",
-        "subtitle": "Choose Sure+. Take care of your patients, even after they leave your clinic.",
+        "tts_text": "Doctor, stay connected. Choose Sure Plus—care beyond your clinic.",
+        "subtitle": "Doctor, stay connected. Choose Sure+—care beyond your clinic.",
     },
 ]
 
@@ -250,6 +187,10 @@ def mp3_duration_seconds(path: str) -> float:
 
 
 async def generate_tts_clips():
+    for fname in os.listdir(PUBLIC_AUDIO_DIR):
+        if fname.endswith(".mp3"):
+            os.remove(os.path.join(PUBLIC_AUDIO_DIR, fname))
+
     timings = {}
     total_speech = 0.0
     for clip in CLIPS:
@@ -278,7 +219,7 @@ async def generate_tts_clips():
             f.write(audio_bytes)
         dur = mp3_duration_seconds(out_path)
         if dur <= 0 and words:
-            dur = words[-1]["end"] + 0.15
+            dur = words[-1]["end"] + 0.12
         speech_end = round(words[-1]["end"] + 0.08, 3) if words else round(dur, 3)
         total_speech += speech_end
         timings[clip["id"]] = {

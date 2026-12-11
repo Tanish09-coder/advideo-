@@ -19,16 +19,11 @@ export const Scene02Riya: React.FC<Scene02Props> = ({solutionStartFrame, riyaTal
   const isSolution = frame >= solutionStartFrame;
   const solLocal = Math.max(0, frame - solutionStartFrame);
 
-  // Problem phase: first half busy, then notices calendar & gasps
-  const realizeFrame = 28;
+  // Problem phase: first beat busy, then notices calendar & gasps
+  const realizeFrame = 16;
   const hasRealized = frame >= realizeFrame;
 
   const calendarShake = hasRealized && !isSolution ? Math.sin(frame * 0.9) * 5 : 0;
-  const gaspPop = spring({
-    frame: Math.max(0, frame - realizeFrame),
-    fps,
-    config: {damping: 10, stiffness: 180},
-  });
 
   const solTransition = spring({
     frame: solLocal,
@@ -37,7 +32,7 @@ export const Scene02Riya: React.FC<Scene02Props> = ({solutionStartFrame, riyaTal
   });
 
   // Switch inside solution between Call Reminder and WhatsApp Reminder
-  const showWhatsApp = solLocal >= 65;
+  const showWhatsApp = solLocal >= 48;
 
   return (
     <AbsoluteFill style={{overflow: 'hidden'}}>
@@ -107,29 +102,6 @@ export const Scene02Riya: React.FC<Scene02Props> = ({solutionStartFrame, riyaTal
               </div>
             </div>
           </div>
-
-          {/* Speech/Shock Indicator when Riya forgets */}
-          {hasRealized && (
-            <div
-              style={{
-                position: 'absolute',
-                top: 525,
-                right: 72,
-                transform: `scale(${gaspPop})`,
-                background: '#FEF2F2',
-                border: `4px solid ${COLORS.alertRed}`,
-                borderRadius: 24,
-                padding: '12px 24px',
-                fontFamily: 'Poppins, Plus Jakarta Sans, sans-serif',
-                fontSize: 30,
-                fontWeight: 800,
-                color: '#B91C1C',
-                boxShadow: '0 8px 18px rgba(239, 68, 68, 0.2)',
-              }}
-            >
-              ! Forgot Appointment !
-            </div>
-          )}
 
           {/* Riya Character */}
           <div
@@ -216,7 +188,7 @@ export const Scene02Riya: React.FC<Scene02Props> = ({solutionStartFrame, riyaTal
                   attachmentTitle="Today, 4:30 PM"
                   attachmentMeta="Dr. Sharma • General Clinic"
                   attachmentType="reminder"
-                  delayFrames={solutionStartFrame + 66}
+                  delayFrames={solutionStartFrame + 50}
                 />
               )}
             </Smartphone>

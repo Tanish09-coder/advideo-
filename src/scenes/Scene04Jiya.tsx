@@ -35,33 +35,6 @@ export const Scene04Jiya: React.FC<Scene04Props> = ({
         <AbsoluteFill>
           <DoctorRoomBg />
 
-          {/* Header Pill */}
-          <div
-            style={{
-              position: 'absolute',
-              top: 110,
-              left: 0,
-              right: 0,
-              display: 'flex',
-              justifyContent: 'center',
-            }}
-          >
-            <div
-              style={{
-                background: '#EDE9FE',
-                border: `4px solid ${COLORS.ink}`,
-                borderRadius: 24,
-                padding: '12px 30px',
-                fontFamily: 'Poppins, Plus Jakarta Sans, sans-serif',
-                fontSize: 31,
-                fontWeight: 800,
-                color: '#5B21B6',
-              }}
-            >
-              Lost Among All Her Documents...
-            </div>
-          </div>
-
           {/* Messy stack of loose paper folders centered on desk */}
           <svg width="260" height="170" viewBox="0 0 260 170" style={{position: 'absolute', bottom: 825, left: 410}}>
             <rect x="20" y="95" width="160" height="24" rx="4" transform="rotate(-6 20 95)" fill="#FEF3C7" stroke={COLORS.ink} strokeWidth="3" />

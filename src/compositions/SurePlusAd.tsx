@@ -124,7 +124,7 @@ export const SurePlusAd: React.FC = () => {
       <Sequence from={s2.startFrame + s2.solutionLocalFrame + 4} durationInFrames={45}>
         <Audio src={staticFile('audio/sfx_phone_ring.wav')} volume={0.42} />
       </Sequence>
-      <Sequence from={s2.startFrame + s2.solutionLocalFrame + 66} durationInFrames={20}>
+      <Sequence from={s2.startFrame + s2.solutionLocalFrame + 50} durationInFrames={20}>
         <Audio src={staticFile('audio/sfx_notification.wav')} volume={0.5} />
       </Sequence>
 
@@ -137,7 +137,7 @@ export const SurePlusAd: React.FC = () => {
       </Sequence>
 
       {/* Scene 4: Paper search & Previous Report chime */}
-      <Sequence from={s4.startFrame + Math.round(2.4 * fps)} durationInFrames={30}>
+      <Sequence from={s4.startFrame + Math.round(1.8 * fps)} durationInFrames={30}>
         <Audio src={staticFile('audio/sfx_paper.wav')} volume={0.32} />
       </Sequence>
       <Sequence from={s4.startFrame + s4.solutionLocalFrame + 4} durationInFrames={24}>

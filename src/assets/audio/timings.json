@@ -1,1357 +1,664 @@
 {
-  "s1_narrator_a": {
-    "file": "audio/s1_narrator_a.mp3",
+  "s1_narrator": {
+    "file": "audio/s1_narrator.mp3",
     "speaker": "narrator",
-    "duration": 3.12,
-    "speechEnd": 2.577,
-    "subtitle": "Running a clinic is not just about treating patients.",
+    "duration": 4.512,
+    "speechEnd": 3.928,
+    "subtitle": "After a clinic visit, small patient problems create big frustrations.",
     "words": [
       {
-        "text": "Running",
-        "start": 0.085,
-        "end": 0.349
+        "text": "After",
+        "start": 0.088,
+        "end": 0.396
       },
       {
         "text": "a",
-        "start": 0.402,
-        "end": 0.455
+        "start": 0.463,
+        "end": 0.521
       },
       {
         "text": "clinic",
-        "start": 0.455,
-        "end": 0.754
+        "start": 0.521,
+        "end": 0.848
       },
       {
-        "text": "is",
-        "start": 0.807,
-        "end": 0.939
-      },
-      {
-        "text": "not",
-        "start": 0.939,
-        "end": 1.15
-      },
-      {
-        "text": "just",
-        "start": 1.15,
-        "end": 1.414
-      },
-      {
-        "text": "about",
-        "start": 1.45,
-        "end": 1.696
-      },
-      {
-        "text": "treating",
-        "start": 1.74,
-        "end": 2.057
-      },
-      {
-        "text": "patients",
-        "start": 2.057,
-        "end": 2.497
-      }
-    ]
-  },
-  "s1_narrator_b": {
-    "file": "audio/s1_narrator_b.mp3",
-    "speaker": "narrator",
-    "duration": 5.64,
-    "speechEnd": 5.121,
-    "subtitle": "Sometimes, even after the consultation, patients face small problems that create big frustrations.",
-    "words": [
-      {
-        "text": "Sometimes",
-        "start": 0.085,
-        "end": 0.561
-      },
-      {
-        "text": "even",
-        "start": 0.693,
-        "end": 0.93
-      },
-      {
-        "text": "after",
-        "start": 0.957,
-        "end": 1.274
-      },
-      {
-        "text": "the",
-        "start": 1.274,
-        "end": 1.353
-      },
-      {
-        "text": "consultation",
-        "start": 1.353,
-        "end": 1.978
-      },
-      {
-        "text": "patients",
-        "start": 2.26,
-        "end": 2.638
-      },
-      {
-        "text": "face",
-        "start": 2.664,
-        "end": 2.928
+        "text": "visit",
+        "start": 0.848,
+        "end": 1.185
       },
       {
         "text": "small",
-        "start": 2.973,
-        "end": 3.245
+        "start": 1.463,
+        "end": 1.762
+      },
+      {
+        "text": "patient",
+        "start": 1.762,
+        "end": 2.127
       },
       {
         "text": "problems",
-        "start": 3.245,
-        "end": 3.642
-      },
-      {
-        "text": "that",
-        "start": 3.642,
-        "end": 3.862
+        "start": 2.127,
+        "end": 2.588
       },
       {
         "text": "create",
-        "start": 3.906,
-        "end": 4.205
+        "start": 2.627,
+        "end": 2.935
       },
       {
         "text": "big",
-        "start": 4.231,
-        "end": 4.425
+        "start": 2.963,
+        "end": 3.165
       },
       {
         "text": "frustrations",
-        "start": 4.434,
-        "end": 5.041
+        "start": 3.185,
+        "end": 3.848
       }
     ]
   },
   "s2_riya": {
     "file": "audio/s2_riya.mp3",
     "speaker": "riya",
-    "duration": 3.912,
-    "speechEnd": 3.271,
-    "subtitle": "Riya: \"Oh no! I completely forgot my doctor's appointment!\"",
+    "duration": 3.768,
+    "speechEnd": 3.094,
+    "subtitle": "Riya: \"Oh no! I forgot my doctor's appointment!\"",
     "words": [
       {
         "text": "Oh",
-        "start": 0.088,
-        "end": 0.239
+        "start": 0.09,
+        "end": 0.252
       },
       {
         "text": "no",
-        "start": 0.249,
-        "end": 0.59
+        "start": 0.262,
+        "end": 0.625
       },
       {
         "text": "I",
-        "start": 1.184,
-        "end": 1.259
-      },
-      {
-        "text": "completely",
-        "start": 1.269,
-        "end": 1.733
+        "start": 1.26,
+        "end": 1.361
       },
       {
         "text": "forgot",
-        "start": 1.742,
-        "end": 2.102
+        "start": 1.371,
+        "end": 1.774
       },
       {
         "text": "my",
-        "start": 2.112,
-        "end": 2.235
+        "start": 1.784,
+        "end": 1.925
       },
       {
         "text": "doctor's",
-        "start": 2.244,
-        "end": 2.614
+        "start": 1.935,
+        "end": 2.329
       },
       {
         "text": "appointment",
-        "start": 2.623,
-        "end": 3.191
-      }
-    ]
-  },
-  "s2_narrator1": {
-    "file": "audio/s2_narrator1.mp3",
-    "speaker": "narrator",
-    "duration": 5.568,
-    "speechEnd": 5.001,
-    "subtitle": "Meet Riya. She had an appointment with her doctor, but her busy schedule made her forget.",
-    "words": [
-      {
-        "text": "Meet",
-        "start": 0.085,
-        "end": 0.288
-      },
-      {
-        "text": "Riya",
-        "start": 0.288,
-        "end": 0.508
-      },
-      {
-        "text": "She",
-        "start": 1.109,
-        "end": 1.303
-      },
-      {
-        "text": "had",
-        "start": 1.303,
-        "end": 1.505
-      },
-      {
-        "text": "an",
-        "start": 1.523,
-        "end": 1.664
-      },
-      {
-        "text": "appointment",
-        "start": 1.664,
-        "end": 2.104
-      },
-      {
-        "text": "with",
-        "start": 2.148,
-        "end": 2.324
-      },
-      {
-        "text": "her",
-        "start": 2.324,
-        "end": 2.5
-      },
-      {
-        "text": "doctor",
-        "start": 2.5,
-        "end": 2.861
-      },
-      {
-        "text": "but",
-        "start": 3.151,
-        "end": 3.292
-      },
-      {
-        "text": "her",
-        "start": 3.292,
-        "end": 3.468
-      },
-      {
-        "text": "busy",
-        "start": 3.468,
-        "end": 3.732
-      },
-      {
-        "text": "schedule",
-        "start": 3.732,
-        "end": 4.137
-      },
-      {
-        "text": "made",
-        "start": 4.137,
-        "end": 4.375
-      },
-      {
-        "text": "her",
-        "start": 4.375,
-        "end": 4.533
-      },
-      {
-        "text": "forget",
-        "start": 4.533,
-        "end": 4.921
+        "start": 2.339,
+        "end": 3.014
       }
     ]
   },
   "s2_narrator2": {
     "file": "audio/s2_narrator2.mp3",
     "speaker": "narrator",
-    "duration": 6.432,
-    "speechEnd": 5.861,
-    "subtitle": "But with Sure+, Riya receives appointment reminders through calls and WhatsApp, helping her remember her visit.",
+    "duration": 5.664,
+    "speechEnd": 5.043,
+    "subtitle": "With Sure+, Riya gets call and WhatsApp reminders, so she never misses her visit.",
     "words": [
       {
-        "text": "But",
-        "start": 0.085,
-        "end": 0.244
-      },
-      {
-        "text": "with",
-        "start": 0.244,
-        "end": 0.437
+        "text": "With",
+        "start": 0.088,
+        "end": 0.262
       },
       {
         "text": "Sure",
-        "start": 0.455,
-        "end": 0.71
+        "start": 0.3,
+        "end": 0.579
       },
       {
         "text": "Plus",
-        "start": 0.71,
-        "end": 1.027
+        "start": 0.579,
+        "end": 0.925
       },
       {
         "text": "Riya",
-        "start": 1.186,
-        "end": 1.406
+        "start": 1.108,
+        "end": 1.358
       },
       {
-        "text": "receives",
-        "start": 1.406,
-        "end": 1.784
+        "text": "gets",
+        "start": 1.358,
+        "end": 1.617
       },
       {
-        "text": "appointment",
-        "start": 1.828,
-        "end": 2.286
-      },
-      {
-        "text": "reminders",
-        "start": 2.312,
-        "end": 2.814
-      },
-      {
-        "text": "through",
-        "start": 2.955,
-        "end": 3.122
-      },
-      {
-        "text": "calls",
-        "start": 3.131,
-        "end": 3.483
+        "text": "call",
+        "start": 1.617,
+        "end": 1.925
       },
       {
         "text": "and",
-        "start": 3.562,
-        "end": 3.73
+        "start": 2.012,
+        "end": 2.175
       },
       {
         "text": "WhatsApp",
-        "start": 3.73,
-        "end": 4.17
+        "start": 2.175,
+        "end": 2.608
       },
       {
-        "text": "helping",
-        "start": 4.399,
-        "end": 4.707
+        "text": "reminders",
+        "start": 2.608,
+        "end": 3.146
+      },
+      {
+        "text": "so",
+        "start": 3.396,
+        "end": 3.569
+      },
+      {
+        "text": "she",
+        "start": 3.579,
+        "end": 3.781
+      },
+      {
+        "text": "never",
+        "start": 3.781,
+        "end": 4.079
+      },
+      {
+        "text": "misses",
+        "start": 4.079,
+        "end": 4.425
       },
       {
         "text": "her",
-        "start": 4.707,
-        "end": 4.892
-      },
-      {
-        "text": "remember",
-        "start": 4.892,
-        "end": 5.27
-      },
-      {
-        "text": "her",
-        "start": 5.27,
-        "end": 5.464
+        "start": 4.425,
+        "end": 4.617
       },
       {
         "text": "visit",
-        "start": 5.464,
-        "end": 5.781
+        "start": 4.617,
+        "end": 4.963
       }
     ]
   },
   "s3_priya": {
     "file": "audio/s3_priya.mp3",
     "speaker": "priya",
-    "duration": 3.984,
-    "speechEnd": 3.416,
-    "subtitle": "Priya: \"Where did I keep that prescription? I need it right now!\"",
+    "duration": 3.576,
+    "speechEnd": 2.963,
+    "subtitle": "Priya: \"Where is my prescription? I need it now!\"",
     "words": [
       {
         "text": "Where",
         "start": 0.1,
-        "end": 0.403
+        "end": 0.402
       },
       {
-        "text": "did",
+        "text": "is",
         "start": 0.412,
-        "end": 0.536
+        "end": 0.533
       },
       {
-        "text": "I",
-        "start": 0.545,
-        "end": 0.678
-      },
-      {
-        "text": "keep",
-        "start": 0.687,
-        "end": 0.876
-      },
-      {
-        "text": "that",
-        "start": 0.886,
-        "end": 1.075
+        "text": "my",
+        "start": 0.544,
+        "end": 0.695
       },
       {
         "text": "prescription",
-        "start": 1.085,
-        "end": 1.691
+        "start": 0.705,
+        "end": 1.35
       },
       {
         "text": "I",
-        "start": 2.332,
-        "end": 2.503
+        "start": 2.036,
+        "end": 2.227
       },
       {
         "text": "need",
-        "start": 2.512,
-        "end": 2.692
+        "start": 2.237,
+        "end": 2.449
       },
       {
         "text": "it",
-        "start": 2.701,
-        "end": 2.806
-      },
-      {
-        "text": "right",
-        "start": 2.815,
-        "end": 3.061
+        "start": 2.459,
+        "end": 2.58
       },
       {
         "text": "now",
-        "start": 3.071,
-        "end": 3.336
-      }
-    ]
-  },
-  "s3_narrator1": {
-    "file": "audio/s3_narrator1.mp3",
-    "speaker": "narrator",
-    "duration": 6.024,
-    "speechEnd": 5.458,
-    "subtitle": "Meet Priya. She needs her prescription, but finding that little piece of paper becomes a big task.",
-    "words": [
-      {
-        "text": "Meet",
-        "start": 0.085,
-        "end": 0.288
-      },
-      {
-        "text": "Priya",
-        "start": 0.288,
-        "end": 0.561
-      },
-      {
-        "text": "She",
-        "start": 1.18,
-        "end": 1.364
-      },
-      {
-        "text": "needs",
-        "start": 1.364,
-        "end": 1.664
-      },
-      {
-        "text": "her",
-        "start": 1.664,
-        "end": 1.84
-      },
-      {
-        "text": "prescription",
-        "start": 1.84,
-        "end": 2.394
-      },
-      {
-        "text": "but",
-        "start": 2.641,
-        "end": 2.79
-      },
-      {
-        "text": "finding",
-        "start": 2.791,
-        "end": 3.125
-      },
-      {
-        "text": "that",
-        "start": 3.125,
-        "end": 3.327
-      },
-      {
-        "text": "little",
-        "start": 3.327,
-        "end": 3.6
-      },
-      {
-        "text": "piece",
-        "start": 3.6,
-        "end": 3.873
-      },
-      {
-        "text": "of",
-        "start": 3.926,
-        "end": 4.067
-      },
-      {
-        "text": "paper",
-        "start": 4.067,
-        "end": 4.384
-      },
-      {
-        "text": "becomes",
-        "start": 4.384,
-        "end": 4.762
-      },
-      {
-        "text": "a",
-        "start": 4.815,
-        "end": 4.868
-      },
-      {
-        "text": "big",
-        "start": 4.868,
-        "end": 5.053
-      },
-      {
-        "text": "task",
-        "start": 5.07,
-        "end": 5.378
+        "start": 2.59,
+        "end": 2.883
       }
     ]
   },
   "s3_narrator2": {
     "file": "audio/s3_narrator2.mp3",
     "speaker": "narrator",
-    "duration": 4.296,
-    "speechEnd": 3.766,
-    "subtitle": "With Sure+, Priya can easily access her prescription on her phone.",
+    "duration": 4.2,
+    "speechEnd": 3.611,
+    "subtitle": "With Sure+, Priya finds her prescription right on her phone.",
     "words": [
       {
         "text": "With",
-        "start": 0.085,
-        "end": 0.244
+        "start": 0.088,
+        "end": 0.262
       },
       {
         "text": "Sure",
-        "start": 0.279,
-        "end": 0.534
+        "start": 0.3,
+        "end": 0.579
       },
       {
         "text": "Plus",
-        "start": 0.534,
-        "end": 0.869
+        "start": 0.579,
+        "end": 0.944
       },
       {
         "text": "Priya",
-        "start": 1.071,
-        "end": 1.3
+        "start": 1.165,
+        "end": 1.387
       },
       {
-        "text": "can",
-        "start": 1.3,
-        "end": 1.52
-      },
-      {
-        "text": "easily",
-        "start": 1.573,
-        "end": 1.899
-      },
-      {
-        "text": "access",
-        "start": 1.943,
-        "end": 2.286
+        "text": "finds",
+        "start": 1.387,
+        "end": 1.752
       },
       {
         "text": "her",
-        "start": 2.286,
-        "end": 2.453
+        "start": 1.752,
+        "end": 1.925
       },
       {
         "text": "prescription",
-        "start": 2.453,
-        "end": 3.008
+        "start": 1.925,
+        "end": 2.502
+      },
+      {
+        "text": "right",
+        "start": 2.502,
+        "end": 2.79
       },
       {
         "text": "on",
-        "start": 3.078,
-        "end": 3.21
+        "start": 2.848,
+        "end": 3.002
       },
       {
         "text": "her",
-        "start": 3.21,
-        "end": 3.377
+        "start": 3.002,
+        "end": 3.185
       },
       {
         "text": "phone",
-        "start": 3.377,
-        "end": 3.686
+        "start": 3.185,
+        "end": 3.531
       }
     ]
   },
   "s4_doctor": {
     "file": "audio/s4_doctor.mp3",
     "speaker": "doctor",
-    "duration": 2.328,
-    "speechEnd": 1.697,
-    "subtitle": "Doctor: \"Could you show me your previous report?\"",
+    "duration": 2.304,
+    "speechEnd": 1.652,
+    "subtitle": "Doctor: \"Could you show your previous report?\"",
     "words": [
       {
         "text": "Could",
-        "start": 0.088,
-        "end": 0.213
+        "start": 0.09,
+        "end": 0.221
       },
       {
         "text": "you",
-        "start": 0.213,
-        "end": 0.3
+        "start": 0.221,
+        "end": 0.312
       },
       {
         "text": "show",
-        "start": 0.3,
-        "end": 0.492
-      },
-      {
-        "text": "me",
-        "start": 0.492,
-        "end": 0.646
+        "start": 0.312,
+        "end": 0.524
       },
       {
         "text": "your",
-        "start": 0.646,
-        "end": 0.819
+        "start": 0.524,
+        "end": 0.735
       },
       {
         "text": "previous",
-        "start": 0.819,
-        "end": 1.213
+        "start": 0.736,
+        "end": 1.149
       },
       {
         "text": "report",
-        "start": 1.213,
-        "end": 1.617
+        "start": 1.149,
+        "end": 1.572
       }
     ]
   },
   "s4_jiya": {
     "file": "audio/s4_jiya.mp3",
     "speaker": "jiya",
-    "duration": 3.456,
-    "speechEnd": 2.898,
-    "subtitle": "Jiya: \"I had it somewhere, doctor… but I can't find it!\"",
+    "duration": 2.808,
+    "speechEnd": 2.206,
+    "subtitle": "Jiya: \"Sorry doctor, I can't find it!\"",
     "words": [
       {
-        "text": "I",
+        "text": "Sorry",
         "start": 0.1,
-        "end": 0.261
-      },
-      {
-        "text": "had",
-        "start": 0.27,
-        "end": 0.422
-      },
-      {
-        "text": "it",
-        "start": 0.431,
-        "end": 0.517
-      },
-      {
-        "text": "somewhere",
-        "start": 0.526,
-        "end": 0.981
+        "end": 0.523
       },
       {
         "text": "doctor",
-        "start": 1.085,
-        "end": 1.615
-      },
-      {
-        "text": "but",
-        "start": 1.776,
-        "end": 1.918
+        "start": 0.533,
+        "end": 1.007
       },
       {
         "text": "I",
-        "start": 1.928,
-        "end": 2.022
+        "start": 1.148,
+        "end": 1.3
       },
       {
         "text": "can't",
-        "start": 2.032,
-        "end": 2.287
+        "start": 1.31,
+        "end": 1.582
       },
       {
         "text": "find",
-        "start": 2.297,
-        "end": 2.6
+        "start": 1.592,
+        "end": 1.894
       },
       {
         "text": "it",
-        "start": 2.609,
-        "end": 2.818
-      }
-    ]
-  },
-  "s4_narrator1": {
-    "file": "audio/s4_narrator1.mp3",
-    "speaker": "narrator",
-    "duration": 6.12,
-    "speechEnd": 5.564,
-    "subtitle": "Meet Jiya. She needs her previous medical report, but it's lost somewhere among all her documents.",
-    "words": [
-      {
-        "text": "Meet",
-        "start": 0.085,
-        "end": 0.288
-      },
-      {
-        "text": "Jiya",
-        "start": 0.296,
-        "end": 0.534
-      },
-      {
-        "text": "She",
-        "start": 1.144,
-        "end": 1.329
-      },
-      {
-        "text": "needs",
-        "start": 1.329,
-        "end": 1.62
-      },
-      {
-        "text": "her",
-        "start": 1.62,
-        "end": 1.796
-      },
-      {
-        "text": "previous",
-        "start": 1.796,
-        "end": 2.192
-      },
-      {
-        "text": "medical",
-        "start": 2.192,
-        "end": 2.535
-      },
-      {
-        "text": "report",
-        "start": 2.535,
-        "end": 2.923
-      },
-      {
-        "text": "but",
-        "start": 3.195,
-        "end": 3.345
-      },
-      {
-        "text": "it's",
-        "start": 3.354,
-        "end": 3.512
-      },
-      {
-        "text": "lost",
-        "start": 3.548,
-        "end": 3.829
-      },
-      {
-        "text": "somewhere",
-        "start": 3.873,
-        "end": 4.243
-      },
-      {
-        "text": "among",
-        "start": 4.305,
-        "end": 4.595
-      },
-      {
-        "text": "all",
-        "start": 4.657,
-        "end": 4.824
-      },
-      {
-        "text": "her",
-        "start": 4.833,
-        "end": 5.009
-      },
-      {
-        "text": "documents",
-        "start": 5.009,
-        "end": 5.484
+        "start": 1.904,
+        "end": 2.126
       }
     ]
   },
   "s4_narrator2": {
     "file": "audio/s4_narrator2.mp3",
     "speaker": "narrator",
-    "duration": 4.344,
-    "speechEnd": 3.81,
-    "subtitle": "With Sure+, Jiya can access her previous report right on her phone.",
+    "duration": 4.392,
+    "speechEnd": 3.793,
+    "subtitle": "With Sure+, Jiya views previous reports anytime on her phone.",
     "words": [
       {
         "text": "With",
-        "start": 0.085,
-        "end": 0.244
+        "start": 0.088,
+        "end": 0.262
       },
       {
         "text": "Sure",
-        "start": 0.279,
-        "end": 0.543
+        "start": 0.3,
+        "end": 0.579
       },
       {
         "text": "Plus",
-        "start": 0.543,
-        "end": 0.86
+        "start": 0.579,
+        "end": 0.935
       },
       {
         "text": "Jiya",
-        "start": 1.045,
-        "end": 1.291
+        "start": 1.127,
+        "end": 1.367
       },
       {
-        "text": "can",
-        "start": 1.291,
-        "end": 1.485
-      },
-      {
-        "text": "access",
-        "start": 1.511,
-        "end": 1.855
-      },
-      {
-        "text": "her",
-        "start": 1.855,
-        "end": 2.013
+        "text": "views",
+        "start": 1.367,
+        "end": 1.665
       },
       {
         "text": "previous",
-        "start": 2.013,
-        "end": 2.392
+        "start": 1.665,
+        "end": 2.05
       },
       {
-        "text": "report",
-        "start": 2.4,
-        "end": 2.761
+        "text": "reports",
+        "start": 2.05,
+        "end": 2.492
       },
       {
-        "text": "right",
-        "start": 2.805,
-        "end": 3.052
+        "text": "anytime",
+        "start": 2.54,
+        "end": 3.002
       },
       {
         "text": "on",
-        "start": 3.105,
-        "end": 3.245
+        "start": 3.031,
+        "end": 3.185
       },
       {
         "text": "her",
-        "start": 3.245,
-        "end": 3.413
+        "start": 3.185,
+        "end": 3.367
       },
       {
         "text": "phone",
-        "start": 3.413,
-        "end": 3.73
+        "start": 3.367,
+        "end": 3.713
       }
     ]
   },
   "s5_bill": {
     "file": "audio/s5_bill.mp3",
     "speaker": "bill_patient",
-    "duration": 3.408,
-    "speechEnd": 2.781,
-    "subtitle": "Patient: \"I need my consultation bill… but where did I keep it?\"",
+    "duration": 2.76,
+    "speechEnd": 2.136,
+    "subtitle": "Patient: \"Where did I keep my consultation bill?\"",
     "words": [
       {
-        "text": "I",
-        "start": 0.088,
-        "end": 0.202
-      },
-      {
-        "text": "need",
-        "start": 0.202,
-        "end": 0.438
-      },
-      {
-        "text": "my",
-        "start": 0.438,
-        "end": 0.609
-      },
-      {
-        "text": "consultation",
-        "start": 0.609,
-        "end": 1.234
-      },
-      {
-        "text": "bill",
-        "start": 1.234,
-        "end": 1.508
-      },
-      {
-        "text": "but",
-        "start": 1.584,
-        "end": 1.764
-      },
-      {
-        "text": "where",
-        "start": 1.764,
-        "end": 2.029
+        "text": "Where",
+        "start": 0.09,
+        "end": 0.352
       },
       {
         "text": "did",
-        "start": 2.029,
-        "end": 2.19
+        "start": 0.352,
+        "end": 0.524
       },
       {
         "text": "I",
-        "start": 2.19,
-        "end": 2.285
+        "start": 0.524,
+        "end": 0.665
       },
       {
         "text": "keep",
-        "start": 2.285,
-        "end": 2.531
+        "start": 0.665,
+        "end": 0.927
       },
       {
-        "text": "it",
-        "start": 2.55,
-        "end": 2.701
-      }
-    ]
-  },
-  "s5_narrator1": {
-    "file": "audio/s5_narrator1.mp3",
-    "speaker": "narrator",
-    "duration": 3.912,
-    "speechEnd": 3.325,
-    "subtitle": "And sometimes, even finding a consultation bill becomes a challenge.",
-    "words": [
-      {
-        "text": "And",
-        "start": 0.085,
-        "end": 0.244
-      },
-      {
-        "text": "sometimes",
-        "start": 0.244,
-        "end": 0.728
-      },
-      {
-        "text": "even",
-        "start": 0.904,
-        "end": 1.124
-      },
-      {
-        "text": "finding",
-        "start": 1.124,
-        "end": 1.494
-      },
-      {
-        "text": "a",
-        "start": 1.546,
-        "end": 1.599
+        "text": "my",
+        "start": 0.927,
+        "end": 1.108
       },
       {
         "text": "consultation",
-        "start": 1.599,
-        "end": 2.233
+        "start": 1.108,
+        "end": 1.754
       },
       {
         "text": "bill",
-        "start": 2.233,
-        "end": 2.409
-      },
-      {
-        "text": "becomes",
-        "start": 2.409,
-        "end": 2.761
-      },
-      {
-        "text": "a",
-        "start": 2.814,
-        "end": 2.876
-      },
-      {
-        "text": "challenge",
-        "start": 2.876,
-        "end": 3.245
+        "start": 1.754,
+        "end": 2.056
       }
     ]
   },
   "s5_narrator2": {
     "file": "audio/s5_narrator2.mp3",
     "speaker": "narrator",
-    "duration": 5.376,
-    "speechEnd": 4.831,
-    "subtitle": "With Sure+, patients can receive their bills on WhatsApp and find them whenever they need them.",
+    "duration": 4.272,
+    "speechEnd": 3.649,
+    "subtitle": "With Sure+, patients get their bills directly on WhatsApp.",
     "words": [
       {
         "text": "With",
-        "start": 0.085,
-        "end": 0.252
+        "start": 0.088,
+        "end": 0.262
       },
       {
         "text": "Sure",
-        "start": 0.288,
-        "end": 0.543
+        "start": 0.3,
+        "end": 0.588
       },
       {
         "text": "Plus",
-        "start": 0.543,
-        "end": 0.851
+        "start": 0.588,
+        "end": 0.935
       },
       {
         "text": "patients",
-        "start": 1.062,
-        "end": 1.406
+        "start": 1.156,
+        "end": 1.56
       },
       {
-        "text": "can",
-        "start": 1.414,
-        "end": 1.573
-      },
-      {
-        "text": "receive",
-        "start": 1.573,
-        "end": 1.907
+        "text": "get",
+        "start": 1.569,
+        "end": 1.781
       },
       {
         "text": "their",
-        "start": 1.907,
-        "end": 2.119
+        "start": 1.781,
+        "end": 2.04
       },
       {
         "text": "bills",
-        "start": 2.119,
-        "end": 2.418
+        "start": 2.04,
+        "end": 2.329
+      },
+      {
+        "text": "directly",
+        "start": 2.329,
+        "end": 2.829
       },
       {
         "text": "on",
-        "start": 2.506,
-        "end": 2.638
+        "start": 2.887,
+        "end": 3.06
       },
       {
         "text": "WhatsApp",
-        "start": 2.638,
-        "end": 3.096
-      },
-      {
-        "text": "and",
-        "start": 3.157,
-        "end": 3.316
-      },
-      {
-        "text": "find",
-        "start": 3.316,
-        "end": 3.545
-      },
-      {
-        "text": "them",
-        "start": 3.545,
-        "end": 3.8
-      },
-      {
-        "text": "whenever",
-        "start": 3.8,
-        "end": 4.152
-      },
-      {
-        "text": "they",
-        "start": 4.152,
-        "end": 4.284
-      },
-      {
-        "text": "need",
-        "start": 4.293,
-        "end": 4.495
-      },
-      {
-        "text": "them",
-        "start": 4.495,
-        "end": 4.751
+        "start": 3.06,
+        "end": 3.569
       }
     ]
   },
-  "s6_narrator_a": {
-    "file": "audio/s6_narrator_a.mp3",
+  "s6_narrator": {
+    "file": "audio/s6_narrator.mp3",
     "speaker": "narrator",
-    "duration": 5.112,
-    "speechEnd": 4.534,
-    "subtitle": "One clinic. Four everyday problems. One smarter way to stay connected.",
+    "duration": 5.736,
+    "speechEnd": 5.109,
+    "subtitle": "One clinic. Four everyday problems. Solved smarter with Sure+.",
     "words": [
       {
         "text": "One",
-        "start": 0.085,
-        "end": 0.27
+        "start": 0.089,
+        "end": 0.294
       },
       {
         "text": "clinic",
-        "start": 0.296,
-        "end": 0.613
+        "start": 0.323,
+        "end": 0.675
       },
       {
         "text": "Four",
-        "start": 1.241,
-        "end": 1.479
+        "start": 1.377,
+        "end": 1.641
       },
       {
         "text": "everyday",
-        "start": 1.549,
-        "end": 1.901
+        "start": 1.719,
+        "end": 2.109
       },
       {
         "text": "problems",
-        "start": 1.91,
-        "end": 2.35
+        "start": 2.119,
+        "end": 2.607
       },
       {
-        "text": "One",
-        "start": 2.984,
-        "end": 3.187
-      },
-      {
-        "text": "smarter",
-        "start": 3.187,
-        "end": 3.565
-      },
-      {
-        "text": "way",
-        "start": 3.565,
-        "end": 3.741
-      },
-      {
-        "text": "to",
-        "start": 3.759,
-        "end": 3.847
-      },
-      {
-        "text": "stay",
-        "start": 3.847,
-        "end": 4.023
-      },
-      {
-        "text": "connected",
-        "start": 4.04,
-        "end": 4.454
-      }
-    ]
-  },
-  "s6_narrator_b": {
-    "file": "audio/s6_narrator_b.mp3",
-    "speaker": "narrator",
-    "duration": 4.032,
-    "speechEnd": 3.457,
-    "subtitle": "Sure+ makes the patient experience easier, even beyond the clinic.",
-    "words": [
-      {
-        "text": "Sure",
-        "start": 0.085,
-        "end": 0.332
-      },
-      {
-        "text": "Plus",
-        "start": 0.332,
-        "end": 0.596
-      },
-      {
-        "text": "makes",
-        "start": 0.596,
-        "end": 0.851
-      },
-      {
-        "text": "the",
-        "start": 0.851,
-        "end": 0.939
-      },
-      {
-        "text": "patient",
-        "start": 0.939,
-        "end": 1.291
-      },
-      {
-        "text": "experience",
-        "start": 1.335,
-        "end": 1.837
-      },
-      {
-        "text": "easier",
-        "start": 1.89,
-        "end": 2.242
-      },
-      {
-        "text": "even",
-        "start": 2.4,
-        "end": 2.62
-      },
-      {
-        "text": "beyond",
-        "start": 2.62,
-        "end": 2.937
-      },
-      {
-        "text": "the",
-        "start": 2.937,
-        "end": 3.052
-      },
-      {
-        "text": "clinic",
-        "start": 3.052,
-        "end": 3.377
-      }
-    ]
-  },
-  "s7_narrator_a": {
-    "file": "audio/s7_narrator_a.mp3",
-    "speaker": "narrator",
-    "duration": 6.288,
-    "speechEnd": 5.723,
-    "subtitle": "Doctor, don't let patients slip through the cracks. Stay connected. Make every interaction count.",
-    "words": [
-      {
-        "text": "Doctor",
-        "start": 0.086,
-        "end": 0.443
-      },
-      {
-        "text": "don't",
-        "start": 0.586,
-        "end": 0.836
-      },
-      {
-        "text": "let",
-        "start": 0.871,
-        "end": 1.059
-      },
-      {
-        "text": "patients",
-        "start": 1.068,
-        "end": 1.488
-      },
-      {
-        "text": "slip",
-        "start": 1.523,
-        "end": 1.773
-      },
-      {
-        "text": "through",
-        "start": 1.8,
-        "end": 1.97
-      },
-      {
-        "text": "the",
-        "start": 1.97,
-        "end": 2.05
-      },
-      {
-        "text": "cracks",
-        "start": 2.05,
-        "end": 2.389
-      },
-      {
-        "text": "Stay",
-        "start": 3.0,
-        "end": 3.161
-      },
-      {
-        "text": "connected",
-        "start": 3.17,
-        "end": 3.607
-      },
-      {
-        "text": "Make",
-        "start": 4.25,
-        "end": 4.438
-      },
-      {
-        "text": "every",
-        "start": 4.5,
-        "end": 4.768
-      },
-      {
-        "text": "interaction",
-        "start": 4.812,
-        "end": 5.321
-      },
-      {
-        "text": "count",
-        "start": 5.348,
-        "end": 5.643
-      }
-    ]
-  },
-  "s7_narrator_b": {
-    "file": "audio/s7_narrator_b.mp3",
-    "speaker": "narrator",
-    "duration": 5.232,
-    "speechEnd": 4.634,
-    "subtitle": "Choose Sure+. Take care of your patients, even after they leave your clinic.",
-    "words": [
-      {
-        "text": "Choose",
-        "start": 0.086,
-        "end": 0.327
-      },
-      {
-        "text": "Sure",
-        "start": 0.362,
-        "end": 0.613
-      },
-      {
-        "text": "Plus",
-        "start": 0.613,
-        "end": 0.943
-      },
-      {
-        "text": "Take",
-        "start": 1.562,
-        "end": 1.75
-      },
-      {
-        "text": "care",
-        "start": 1.768,
-        "end": 2.036
-      },
-      {
-        "text": "of",
-        "start": 2.098,
-        "end": 2.25
-      },
-      {
-        "text": "your",
-        "start": 2.25,
-        "end": 2.42
-      },
-      {
-        "text": "patients",
-        "start": 2.42,
-        "end": 2.875
-      },
-      {
-        "text": "even",
-        "start": 3.071,
-        "end": 3.295
-      },
-      {
-        "text": "after",
-        "start": 3.33,
+        "text": "Solved",
+        "start": 3.311,
         "end": 3.643
       },
       {
-        "text": "they",
-        "start": 3.643,
-        "end": 3.786
+        "text": "smarter",
+        "start": 3.691,
+        "end": 4.15
       },
       {
-        "text": "leave",
-        "start": 3.821,
-        "end": 4.018
+        "text": "with",
+        "start": 4.16,
+        "end": 4.375
+      },
+      {
+        "text": "Sure",
+        "start": 4.375,
+        "end": 4.658
+      },
+      {
+        "text": "Plus",
+        "start": 4.658,
+        "end": 5.029
+      }
+    ]
+  },
+  "s7_narrator": {
+    "file": "audio/s7_narrator.mp3",
+    "speaker": "narrator",
+    "duration": 5.04,
+    "speechEnd": 4.386,
+    "subtitle": "Doctor, stay connected. Choose Sure+—care beyond your clinic.",
+    "words": [
+      {
+        "text": "Doctor",
+        "start": 0.09,
+        "end": 0.486
+      },
+      {
+        "text": "stay",
+        "start": 0.645,
+        "end": 0.844
+      },
+      {
+        "text": "connected",
+        "start": 0.864,
+        "end": 1.32
+      },
+      {
+        "text": "Choose",
+        "start": 2.034,
+        "end": 2.312
+      },
+      {
+        "text": "Sure",
+        "start": 2.351,
+        "end": 2.639
+      },
+      {
+        "text": "Plus",
+        "start": 2.639,
+        "end": 2.976
+      },
+      {
+        "text": "care",
+        "start": 3.125,
+        "end": 3.373
+      },
+      {
+        "text": "beyond",
+        "start": 3.373,
+        "end": 3.74
       },
       {
         "text": "your",
-        "start": 4.018,
-        "end": 4.214
+        "start": 3.74,
+        "end": 3.948
       },
       {
         "text": "clinic",
-        "start": 4.232,
-        "end": 4.554
+        "start": 3.948,
+        "end": 4.306
       }
     ]
   }
