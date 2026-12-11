@@ -1,0 +1,614 @@
+{
+  "s1_doctor1": {
+    "file": "audio/s1_doctor1.mp3",
+    "speaker": "doctor",
+    "duration": 5.784,
+    "speechEnd": 4.808,
+    "subtitle": "Clinic mein patient dekhna toh aasan hai, par bill aur paperwork mein bahut time jaata hai!",
+    "words": [
+      {
+        "text": "Clinic",
+        "start": 0.089,
+        "end": 0.353
+      },
+      {
+        "text": "में",
+        "start": 0.353,
+        "end": 0.509
+      },
+      {
+        "text": "patient",
+        "start": 0.509,
+        "end": 0.89
+      },
+      {
+        "text": "देखना",
+        "start": 0.919,
+        "end": 1.31
+      },
+      {
+        "text": "तो",
+        "start": 1.31,
+        "end": 1.466
+      },
+      {
+        "text": "आसान",
+        "start": 1.515,
+        "end": 1.886
+      },
+      {
+        "text": "है",
+        "start": 1.896,
+        "end": 2.091
+      },
+      {
+        "text": "पर",
+        "start": 2.277,
+        "end": 2.433
+      },
+      {
+        "text": "bill",
+        "start": 2.433,
+        "end": 2.687
+      },
+      {
+        "text": "और",
+        "start": 2.745,
+        "end": 2.882
+      },
+      {
+        "text": "paperwork",
+        "start": 2.892,
+        "end": 3.497
+      },
+      {
+        "text": "में",
+        "start": 3.497,
+        "end": 3.654
+      },
+      {
+        "text": "बहुत",
+        "start": 3.654,
+        "end": 3.966
+      },
+      {
+        "text": "time",
+        "start": 3.976,
+        "end": 4.2
+      },
+      {
+        "text": "जाता",
+        "start": 4.2,
+        "end": 4.484
+      },
+      {
+        "text": "है",
+        "start": 4.484,
+        "end": 4.728
+      }
+    ]
+  },
+  "s1_patient": {
+    "file": "audio/s1_patient.mp3",
+    "speaker": "patient",
+    "duration": 3.168,
+    "speechEnd": 2.534,
+    "subtitle": "Patient: \"Doctor, mera purana bill mil jayega?\"",
+    "words": [
+      {
+        "text": "Doctor",
+        "start": 0.1,
+        "end": 0.746
+      },
+      {
+        "text": "मेरा",
+        "start": 0.902,
+        "end": 1.246
+      },
+      {
+        "text": "पुराना",
+        "start": 1.256,
+        "end": 1.642
+      },
+      {
+        "text": "bill",
+        "start": 1.652,
+        "end": 1.819
+      },
+      {
+        "text": "मिल",
+        "start": 1.829,
+        "end": 1.996
+      },
+      {
+        "text": "जाएगा",
+        "start": 2.006,
+        "end": 2.454
+      }
+    ]
+  },
+  "s1_doctor2": {
+    "file": "audio/s1_doctor2.mp3",
+    "speaker": "doctor",
+    "duration": 3.984,
+    "speechEnd": 3.011,
+    "subtitle": "Aur purane bills dhoondhna… poora desk bikhar jaata hai!",
+    "words": [
+      {
+        "text": "और",
+        "start": 0.089,
+        "end": 0.216
+      },
+      {
+        "text": "पुराने",
+        "start": 0.265,
+        "end": 0.636
+      },
+      {
+        "text": "bills",
+        "start": 0.636,
+        "end": 0.919
+      },
+      {
+        "text": "ढूँढना",
+        "start": 0.919,
+        "end": 1.349
+      },
+      {
+        "text": "पूरा",
+        "start": 1.525,
+        "end": 1.808
+      },
+      {
+        "text": "desk",
+        "start": 1.808,
+        "end": 2.062
+      },
+      {
+        "text": "बिखर",
+        "start": 2.071,
+        "end": 2.364
+      },
+      {
+        "text": "जाता",
+        "start": 2.364,
+        "end": 2.667
+      },
+      {
+        "text": "है",
+        "start": 2.667,
+        "end": 2.931
+      }
+    ]
+  },
+  "s2_doctor": {
+    "file": "audio/s2_doctor.mp3",
+    "speaker": "doctor",
+    "duration": 5.352,
+    "speechEnd": 4.368,
+    "subtitle": "Next patient wait kar raha hai, aur reception abhi tak paper dhoondhne mein atka hai!",
+    "words": [
+      {
+        "text": "Next",
+        "start": 0.089,
+        "end": 0.343
+      },
+      {
+        "text": "patient",
+        "start": 0.353,
+        "end": 0.724
+      },
+      {
+        "text": "wait",
+        "start": 0.743,
+        "end": 0.997
+      },
+      {
+        "text": "कर",
+        "start": 1.017,
+        "end": 1.134
+      },
+      {
+        "text": "रहा",
+        "start": 1.134,
+        "end": 1.378
+      },
+      {
+        "text": "है",
+        "start": 1.378,
+        "end": 1.583
+      },
+      {
+        "text": "और",
+        "start": 1.788,
+        "end": 1.915
+      },
+      {
+        "text": "reception",
+        "start": 1.925,
+        "end": 2.433
+      },
+      {
+        "text": "अभी",
+        "start": 2.443,
+        "end": 2.687
+      },
+      {
+        "text": "तक",
+        "start": 2.687,
+        "end": 2.862
+      },
+      {
+        "text": "paper",
+        "start": 2.862,
+        "end": 3.214
+      },
+      {
+        "text": "ढूँढने",
+        "start": 3.224,
+        "end": 3.595
+      },
+      {
+        "text": "में",
+        "start": 3.595,
+        "end": 3.702
+      },
+      {
+        "text": "अटका",
+        "start": 3.741,
+        "end": 4.034
+      },
+      {
+        "text": "है",
+        "start": 4.034,
+        "end": 4.288
+      }
+    ]
+  },
+  "s3_doctor1": {
+    "file": "audio/s3_doctor1.mp3",
+    "speaker": "doctor",
+    "duration": 5.472,
+    "speechEnd": 4.534,
+    "subtitle": "Phir maine choose kiya Sure+! Ab ek click mein digital consultation bill ban jaata hai.",
+    "words": [
+      {
+        "text": "फिर",
+        "start": 0.089,
+        "end": 0.265
+      },
+      {
+        "text": "मैंने",
+        "start": 0.275,
+        "end": 0.558
+      },
+      {
+        "text": "choose",
+        "start": 0.577,
+        "end": 0.861
+      },
+      {
+        "text": "किया",
+        "start": 0.861,
+        "end": 1.085
+      },
+      {
+        "text": "Sure",
+        "start": 1.085,
+        "end": 1.378
+      },
+      {
+        "text": "Plus!",
+        "start": 1.378,
+        "end": 1.7
+      },
+      {
+        "text": "अब",
+        "start": 1.749,
+        "end": 1.896
+      },
+      {
+        "text": "एक",
+        "start": 1.974,
+        "end": 2.14
+      },
+      {
+        "text": "click",
+        "start": 2.15,
+        "end": 2.355
+      },
+      {
+        "text": "में",
+        "start": 2.364,
+        "end": 2.521
+      },
+      {
+        "text": "digital",
+        "start": 2.521,
+        "end": 2.882
+      },
+      {
+        "text": "consultation",
+        "start": 2.882,
+        "end": 3.556
+      },
+      {
+        "text": "bill",
+        "start": 3.556,
+        "end": 3.741
+      },
+      {
+        "text": "बन",
+        "start": 3.741,
+        "end": 3.898
+      },
+      {
+        "text": "जाता",
+        "start": 3.907,
+        "end": 4.21
+      },
+      {
+        "text": "है",
+        "start": 4.21,
+        "end": 4.454
+      }
+    ]
+  },
+  "s3_doctor2": {
+    "file": "audio/s3_doctor2.mp3",
+    "speaker": "doctor",
+    "duration": 4.584,
+    "speechEnd": 3.909,
+    "subtitle": "Aur patient ko turant WhatsApp par bill mil jaata hai—bina kisi paper ke!",
+    "words": [
+      {
+        "text": "और",
+        "start": 0.089,
+        "end": 0.226
+      },
+      {
+        "text": "patient",
+        "start": 0.255,
+        "end": 0.665
+      },
+      {
+        "text": "को",
+        "start": 0.665,
+        "end": 0.802
+      },
+      {
+        "text": "तुरंत",
+        "start": 0.802,
+        "end": 1.124
+      },
+      {
+        "text": "WhatsApp",
+        "start": 1.153,
+        "end": 1.632
+      },
+      {
+        "text": "पर",
+        "start": 1.632,
+        "end": 1.798
+      },
+      {
+        "text": "bill",
+        "start": 1.798,
+        "end": 1.993
+      },
+      {
+        "text": "मिल",
+        "start": 1.993,
+        "end": 2.179
+      },
+      {
+        "text": "जाता",
+        "start": 2.179,
+        "end": 2.452
+      },
+      {
+        "text": "है",
+        "start": 2.452,
+        "end": 2.657
+      },
+      {
+        "text": "बिना",
+        "start": 2.784,
+        "end": 3.038
+      },
+      {
+        "text": "किसी",
+        "start": 3.038,
+        "end": 3.282
+      },
+      {
+        "text": "paper",
+        "start": 3.312,
+        "end": 3.605
+      },
+      {
+        "text": "के",
+        "start": 3.614,
+        "end": 3.829
+      }
+    ]
+  },
+  "s4_doctor": {
+    "file": "audio/s4_doctor.mp3",
+    "speaker": "doctor",
+    "duration": 7.296,
+    "speechEnd": 6.623,
+    "subtitle": "Ab reception bhi organised hai, koi paper searching nahi! Main aaraam se apne patients par focus karta hoon.",
+    "words": [
+      {
+        "text": "अब",
+        "start": 0.089,
+        "end": 0.236
+      },
+      {
+        "text": "reception",
+        "start": 0.245,
+        "end": 0.743
+      },
+      {
+        "text": "भी",
+        "start": 0.743,
+        "end": 0.89
+      },
+      {
+        "text": "organised",
+        "start": 0.929,
+        "end": 1.495
+      },
+      {
+        "text": "है",
+        "start": 1.505,
+        "end": 1.739
+      },
+      {
+        "text": "कोई",
+        "start": 1.974,
+        "end": 2.189
+      },
+      {
+        "text": "paper",
+        "start": 2.218,
+        "end": 2.54
+      },
+      {
+        "text": "searching",
+        "start": 2.54,
+        "end": 2.931
+      },
+      {
+        "text": "नहीं",
+        "start": 2.931,
+        "end": 3.263
+      },
+      {
+        "text": "मैं",
+        "start": 3.994,
+        "end": 4.17
+      },
+      {
+        "text": "आराम",
+        "start": 4.229,
+        "end": 4.541
+      },
+      {
+        "text": "से",
+        "start": 4.541,
+        "end": 4.707
+      },
+      {
+        "text": "अपने",
+        "start": 4.707,
+        "end": 5.029
+      },
+      {
+        "text": "patients",
+        "start": 5.029,
+        "end": 5.508
+      },
+      {
+        "text": "पर",
+        "start": 5.508,
+        "end": 5.674
+      },
+      {
+        "text": "focus",
+        "start": 5.674,
+        "end": 6.035
+      },
+      {
+        "text": "करता",
+        "start": 6.035,
+        "end": 6.328
+      },
+      {
+        "text": "हूँ",
+        "start": 6.328,
+        "end": 6.543
+      }
+    ]
+  },
+  "s5_doctor": {
+    "file": "audio/s5_doctor.mp3",
+    "speaker": "doctor",
+    "duration": 6.552,
+    "speechEnd": 5.84,
+    "subtitle": "Less paperwork, more focus on patients! Choose Sure+—start your free trial today!",
+    "words": [
+      {
+        "text": "Less",
+        "start": 0.09,
+        "end": 0.33
+      },
+      {
+        "text": "paperwork",
+        "start": 0.34,
+        "end": 0.93
+      },
+      {
+        "text": "more",
+        "start": 1.07,
+        "end": 1.31
+      },
+      {
+        "text": "focus",
+        "start": 1.31,
+        "end": 1.72
+      },
+      {
+        "text": "on",
+        "start": 1.78,
+        "end": 1.93
+      },
+      {
+        "text": "patients",
+        "start": 1.93,
+        "end": 2.46
+      },
+      {
+        "text": "Choose",
+        "start": 3.17,
+        "end": 3.46
+      },
+      {
+        "text": "Sure",
+        "start": 3.49,
+        "end": 3.79
+      },
+      {
+        "text": "Plus",
+        "start": 3.79,
+        "end": 4.13
+      },
+      {
+        "text": "start",
+        "start": 4.27,
+        "end": 4.62
+      },
+      {
+        "text": "your",
+        "start": 4.62,
+        "end": 4.86
+      },
+      {
+        "text": "free",
+        "start": 4.86,
+        "end": 5.09
+      },
+      {
+        "text": "trial",
+        "start": 5.11,
+        "end": 5.44
+      },
+      {
+        "text": "today",
+        "start": 5.44,
+        "end": 5.76
+      }
+    ]
+  }
+}
