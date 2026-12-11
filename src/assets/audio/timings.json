@@ -1,0 +1,119 @@
+{
+  "s1_patient": {
+    "file": "audio/s1_patient.mp3",
+    "speaker": "patient",
+    "duration": 2.592,
+    "speechEnd": 1.899,
+    "subtitle": "Patient: \"Doctor, bill mil jayega?\"",
+    "words": [
+      {
+        "text": "Doctor",
+        "start": 0.1,
+        "end": 0.792
+      },
+      {
+        "text": "bill",
+        "start": 0.881,
+        "end": 1.149
+      },
+      {
+        "text": "मिल",
+        "start": 1.16,
+        "end": 1.328
+      },
+      {
+        "text": "जाएगा",
+        "start": 1.339,
+        "end": 1.819
+      }
+    ]
+  },
+  "s3_doctor": {
+    "file": "audio/s3_doctor.mp3",
+    "speaker": "doctor",
+    "duration": 2.808,
+    "speechEnd": 2.065,
+    "subtitle": "Phir maine choose kiya Sure+.",
+    "words": [
+      {
+        "text": "फिर",
+        "start": 0.093,
+        "end": 0.289
+      },
+      {
+        "text": "मैंने",
+        "start": 0.3,
+        "end": 0.648
+      },
+      {
+        "text": "choose",
+        "start": 0.68,
+        "end": 0.996
+      },
+      {
+        "text": "किया",
+        "start": 0.996,
+        "end": 1.257
+      },
+      {
+        "text": "Sure",
+        "start": 1.257,
+        "end": 1.593
+      },
+      {
+        "text": "Plus",
+        "start": 1.593,
+        "end": 1.985
+      }
+    ]
+  },
+  "s5_doctor": {
+    "file": "audio/s5_doctor.mp3",
+    "speaker": "doctor",
+    "duration": 4.296,
+    "speechEnd": 3.562,
+    "subtitle": "Less paperwork. More focus on patients. Sure+.",
+    "words": [
+      {
+        "text": "Less",
+        "start": 0.094,
+        "end": 0.346
+      },
+      {
+        "text": "paperwork",
+        "start": 0.357,
+        "end": 1.004
+      },
+      {
+        "text": "more",
+        "start": 1.136,
+        "end": 1.399
+      },
+      {
+        "text": "focus",
+        "start": 1.399,
+        "end": 1.837
+      },
+      {
+        "text": "on",
+        "start": 1.903,
+        "end": 2.057
+      },
+      {
+        "text": "patients",
+        "start": 2.057,
+        "end": 2.594
+      },
+      {
+        "text": "Sure",
+        "start": 2.769,
+        "end": 3.087
+      },
+      {
+        "text": "Plus",
+        "start": 3.087,
+        "end": 3.482
+      }
+    ]
+  }
+}
