@@ -13,74 +13,74 @@ os.makedirs(PUBLIC_AUDIO_DIR, exist_ok=True)
 os.makedirs(SRC_AUDIO_DIR, exist_ok=True)
 
 CLIPS = [
-    # Scene 1 (0 - 8s)
+    # Scene 1 (0 - 7s)
     {
         "id": "s1_vo",
         "speaker": "doctor",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+28%",
-        "pitch": "+0Hz",
-        "tts_text": "Doctor बनना सिर्फ़ patients को treat करना नहीं होता, हर दिन हम अपना time और attention उनके लिए plan करते हैं।",
-        "subtitle": "Doctor banna sirf patients ko treat karna nahi hota… Har din hum apna time aur attention unke liye plan karte hain.",
+        "voice": "en-GB-RyanNeural",
+        "rate": "+6%",
+        "pitch": "-2Hz",
+        "tts_text": "Being a doctor isn't only about treating patients. Every day, we plan our time and attention around them.",
+        "subtitle": "Being a doctor isn't only about treating patients… Every day, we plan our time and attention around them.",
     },
-    # Scene 2 (8 - 17s)
+    # Scene 2 (7 - 15s)
     {
         "id": "s2_vo",
         "speaker": "doctor",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+28%",
-        "pitch": "+0Hz",
-        "tts_text": "कल मैंने एक patient का appointment fix किया था, लेकिन आज, वो patient आया ही नहीं।",
-        "subtitle": "Kal maine ek patient ka appointment fix kiya tha. Lekin aaj… woh patient aaya hi nahi.",
+        "voice": "en-GB-RyanNeural",
+        "rate": "+6%",
+        "pitch": "-2Hz",
+        "tts_text": "Yesterday, I confirmed an appointment for a patient. Yet today, they never arrived.",
+        "subtitle": "Yesterday, I confirmed an appointment for a patient. Yet today… they never arrived.",
     },
     {
         "id": "s2_soft",
         "speaker": "doctor_soft",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+14%",
-        "pitch": "-5Hz",
-        "tts_text": "शायद appointment भूल गया होगा।",
-        "subtitle": '"Shayad appointment bhool gaya hoga…"',
+        "voice": "en-GB-RyanNeural",
+        "rate": "-4%",
+        "pitch": "-6Hz",
+        "tts_text": "Perhaps they simply forgot.",
+        "subtitle": '"Perhaps they simply forgot…"',
     },
-    # Scene 3 (17 - 25s)
+    # Scene 3 (15 - 23.5s)
     {
         "id": "s3_vo",
         "speaker": "doctor",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+30%",
-        "pitch": "+0Hz",
-        "tts_text": "हो सकता है patient busy हो गया हो, या appointment याद ही ना रहा हो, लेकिन एक missed appointment का मतलब है, मेरा valuable time waste होना।",
-        "subtitle": "Ho sakta hai patient busy ho gaya ho… ya appointment yaad hi na raha ho. Lekin ek missed appointment ka matlab hai… mera valuable time waste hona.",
+        "voice": "en-GB-RyanNeural",
+        "rate": "+8%",
+        "pitch": "-2Hz",
+        "tts_text": "Maybe life got busy, or the appointment slipped their mind. But one missed visit means my valuable time goes to waste.",
+        "subtitle": "Maybe life got busy… or the appointment slipped their mind. But one missed visit means… my valuable time goes to waste.",
     },
-    # Scene 4 (25 - 36s)
+    # Scene 4 (23.5 - 33.5s)
     {
         "id": "s4_vo",
         "speaker": "doctor",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+28%",
-        "pitch": "+0Hz",
-        "tts_text": "इसीलिए मैंने choose किया Sure Plus, अब मेरे patients को appointment के लिए call और WhatsApp reminders मिलते हैं, ताकि उन्हें अपना appointment याद रहे।",
-        "subtitle": "Isiliye maine choose kiya Sure+. Ab mere patients ko appointment ke liye call aur WhatsApp reminders milte hain… taaki unhe apna appointment yaad rahe.",
+        "voice": "en-GB-RyanNeural",
+        "rate": "+8%",
+        "pitch": "-2Hz",
+        "tts_text": "That's why I chose ShorePlus. Now my patients receive automated call and WhatsApp reminders, so their appointment stays top of mind.",
+        "subtitle": "That's why I chose Sure+. Now my patients receive automated call and WhatsApp reminders… so their appointment stays top of mind.",
     },
-    # Scene 5 (36 - 41s)
+    # Scene 5 (33.5 - 38.5s)
     {
         "id": "s5_vo",
         "speaker": "doctor",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+28%",
-        "pitch": "+0Hz",
-        "tts_text": "छोटी सी reminder, लेकिन clinic के daily management में एक बड़ा difference.",
-        "subtitle": "Chhoti si reminder… lekin clinic ke daily management mein ek bada difference.",
+        "voice": "en-GB-RyanNeural",
+        "rate": "+6%",
+        "pitch": "-2Hz",
+        "tts_text": "A small reminder, yet a remarkable difference in how my clinic runs every day.",
+        "subtitle": "A small reminder… yet a remarkable difference in how my clinic runs every day.",
     },
-    # Scene 6 (41 - 45s)
+    # Scene 6 (38.5 - 45s)
     {
         "id": "s6_vo",
         "speaker": "doctor",
-        "voice": "hi-IN-MadhurNeural",
-        "rate": "+26%",
-        "pitch": "+0Hz",
-        "tts_text": "Sure Plus के साथ, stay connected with your patients. Start your free trial today!",
-        "subtitle": "Sure+ ke saath, stay connected with your patients. Start your free trial today!",
+        "voice": "en-GB-RyanNeural",
+        "rate": "+4%",
+        "pitch": "-2Hz",
+        "tts_text": "With ShorePlus, stay effortlessly connected with your patients. Start your free trial today!",
+        "subtitle": "With Sure+, stay effortlessly connected with your patients. Start your free trial today!",
     },
 ]
 

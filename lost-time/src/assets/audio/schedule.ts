@@ -1,6 +1,6 @@
 import timingsRaw from './timings.json';
 import {EXACT_TOTAL_FRAMES, VIDEO_FPS} from '../../constants/theme';
-import {SubtitleCue} from '../../components/Subtitle';
+import {SubtitleCue, SubtitleWord} from '../../components/Subtitle';
 
 export interface WordTiming {
   text: string;
@@ -39,6 +39,47 @@ export interface SceneSchedule {
 }
 
 const secToFrames = (sec: number) => Math.round(sec * VIDEO_FPS);
+
+/**
+ * Aligns Romanized Hinglish subtitle tokens with Edge TTS word timestamps.
+ * Merges consecutive "Sure" + "Plus" timing entries to match "Sure+" tokens.
+ */
+function alignSubtitleWords(
+  subtitle: string,
+  rawWords: WordTiming[],
+  clipStartSec: number,
+): SubtitleWord[] {
+  const tokens = subtitle.trim().split(/\s+/).filter(Boolean);
+  const mergedTimings: WordTiming[] = [];
+
+  for (let i = 0; i < rawWords.length; i += 1) {
+    const curr = rawWords[i];
+    const next = rawWords[i + 1];
+    if (
+      curr.text.toLowerCase() === 'sure' &&
+      next &&
+      next.text.toLowerCase() === 'plus'
+    ) {
+      mergedTimings.push({
+        text: 'Sure+',
+        start: curr.start,
+        end: next.end,
+      });
+      i += 1;
+    } else {
+      mergedTimings.push(curr);
+    }
+  }
+
+  return tokens.map((token, idx) => {
+    const timing = mergedTimings[Math.min(idx, mergedTimings.length - 1)];
+    return {
+      text: token,
+      startSec: clipStartSec + timing.start,
+      endSec: clipStartSec + timing.end,
+    };
+  });
+}
 
 function buildScene(
   id: string,
@@ -116,13 +157,17 @@ function buildSchedule() {
     sc.clips.map((c) => ({...c, sceneStartFrame: sc.startFrame})),
   );
 
-  const subtitleCues: SubtitleCue[] = allClips.map((c) => ({
-    id: c.id,
-    speaker: c.speaker,
-    startSec: c.globalStartFrame / VIDEO_FPS,
-    endSec: c.sceneStartFrame / VIDEO_FPS + c.localEndSec + 0.14,
-    text: c.subtitle,
-  }));
+  const subtitleCues: SubtitleCue[] = allClips.map((c) => {
+    const clipStartSec = c.globalStartFrame / VIDEO_FPS;
+    return {
+      id: c.id,
+      speaker: c.speaker,
+      startSec: clipStartSec,
+      endSec: c.sceneStartFrame / VIDEO_FPS + c.localEndSec + 0.14,
+      text: c.subtitle,
+      words: alignSubtitleWords(c.subtitle, c.words, clipStartSec),
+    };
+  });
 
   return {
     scenes,

@@ -80,10 +80,10 @@ export const Scene04SurePlus: React.FC<Scene04Props> = ({doctorTalking}) => {
               ) : (
                 <WhatsAppMessage
                   badgeText="Appointment Reminder"
-                  title="Namaste Riya! Friendly Reminder"
+                  title="Hello Riya! Friendly Reminder"
                   lines={[
-                    'Aaj aapka appointment Dr. Sharma ke clinic par 11:00 AM baje hai.',
-                    'Please samay par pahunchein.',
+                    "Your appointment at Dr. Sharma's clinic is today at 11:00 AM.",
+                    'Please arrive on time.',
                   ]}
                   attachmentTitle="Today, 11:00 AM"
                   attachmentMeta="Dr. Sharma • City Clinic"

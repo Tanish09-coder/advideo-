@@ -3,6 +3,7 @@ node_modules/
 dist/
 build/
 output/checks/
+output/versions/
 *.log
 .DS_Store
 __pycache__/

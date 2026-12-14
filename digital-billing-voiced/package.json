@@ -5,7 +5,13 @@
   "scripts": {
     "dev": "remotion studio src/index.ts",
     "studio": "remotion studio src/index.ts",
-    "build": "remotion render src/index.ts SurePlusDigitalBillingVoiced output/sure-plus-digital-billing-voiced.mp4"
+    "build": "remotion render src/index.ts SurePlusDigitalBillingVoiced output/sure-plus-digital-billing-voiced.mp4",
+    "version:save": "node ../scripts/versions.mjs save",
+    "version:list": "node ../scripts/versions.mjs list",
+    "version:open": "node ../scripts/versions.mjs open",
+    "version:restore": "node ../scripts/versions.mjs restore",
+    "version:diff": "node ../scripts/versions.mjs diff",
+    "version:delete": "node ../scripts/versions.mjs delete"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.0",
